@@ -1,0 +1,54 @@
+{
+  "notFound": {
+    "title": "404",
+    "subtitle": "Pagina non trovata",
+    "description": "Non è stato possibile trovare la risorsa richiesta",
+    "returnHome": "Torna alla home"
+  },
+  "header": {
+    "title": "Kahoot Generator AI",
+    "subtitle": "Genera quiz interattivi con intelligenza artificiale",
+    "keywords": "kahoot, quiz, intelligenza artificiale, generazione di quiz, creazione di quiz, quiz interattivo, quiz online, quiz online gratuito"
+  },
+  "form": {
+    "createQuiz": "Crea un Quiz",
+    "description": "Descrivi il tuo argomento e lascia che l'IA generi le domande",
+    "topic": "Argomento del quiz o domande esistenti",
+    "topicPlaceholder": "Es: Storia italiana O incolla le tue domande",
+    "numberOfQuestions": "Numero di domande",
+    "customNumber": "Numero personalizzato",
+    "generateQuiz": "Genera Quiz",
+    "generating": "Generazione in corso...",
+    "exportExcel": "Esporta in Excel",
+    "useHistory": "Usa contesto dalle domande precedenti",
+    "clearHistory": "Cancella cronologia",
+    "contextActive": "Contesto attivo"
+  },
+  "results": {
+    "quizGenerated": "Quiz generato",
+    "questions": "domande",
+    "subject": "Argomento",
+    "question": "Domanda",
+    "answer1": "Risposta 1",
+    "answer2": "Risposta 2",
+    "answer3": "Risposta 3",
+    "answer4": "Risposta 4",
+    "timeLimit": "Tempo (sec)",
+    "correctAnswer": "Risposta corretta",
+    "noQuiz": "Nessun quiz generato",
+    "fillForm": "Compila il modulo e clicca su \"Genera Quiz\" per iniziare",
+    "aiGenerating": "L'IA sta generando le tue domande...",
+    "questionsGenerated": "Domande generate",
+    "gameMinutes": "Minuti di gioco",
+    "quizLanguage": "Lingua del quiz",
+    "aiWorkingDescription": "L'IA sta lavorando al tuo quiz personalizzato...",
+    "errorGeneration": "Si è verificato un errore durante la generazione del quiz. Per favore riprova."
+  },
+  "languages": {
+    "en": "Inglese",
+    "fr": "Francese",
+    "es": "Spagnolo",
+    "de": "Tedesco",
+    "it": "Italiano"
+  }
+}
